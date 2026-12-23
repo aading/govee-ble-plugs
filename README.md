@@ -1,5 +1,14 @@
 # Govee BLE Smart Plug Integration for HomeAssistant
 
+> **About this fork (aading/govee-ble-plugs):** a copy of
+> [virtuald/govee-ble-plugs](https://github.com/virtuald/govee-ble-plugs) with one fix: support for
+> H5086 plugs whose newer firmware only speaks the encrypted (H5083-style) protocol. Those plugs
+> fail to pair upstream with `Characteristic ...0d2b11 was not found`. The fix is proposed upstream in
+> [PR #20](https://github.com/virtuald/govee-ble-plugs/pull/20); once it is merged, switch back to
+> upstream and archive this fork. Used by one Home Assistant install to power-cycle the modem and
+> router over Bluetooth when the internet is down.
+
+
 ![Govee Logo](assets/govee-logo.png)
 
 Control your Govee Smart Plugs via BLE directly from HomeAssistant!
